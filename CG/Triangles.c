@@ -8,7 +8,7 @@
 //{
 //    glClear(GL_COLOR_BUFFER_BIT);
 //
-//    glColor3f(1.0f, 1.0f, 1.0f);   // White triangle
+//    glColor3f(1.0f, 1.0f, 1.0f);
 //
 //    glBegin(GL_TRIANGLES);
 //        glVertex2i(100, 100);
@@ -27,7 +27,7 @@
 //    glutInitWindowPosition(200, 100);
 //    glutCreateWindow("Triangle");
 //
-//    glClearColor(0.0, 0.0, 0.0, 1.0);   // Black background
+//    glClearColor(0.0, 0.0, 0.0, 1.0);   
 //
 //    glMatrixMode(GL_PROJECTION);
 //    glLoadIdentity();
